@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rag_001",
+    "question": "7天无理由退货需要什么条件？",
+    "ground_truth": "商品需未拆封、附原始发票、自签收起7天内申请",
+    "source_doc": "退换货政策.pdf",
+    "source_section": "第3条"
+  },
+  {
+    "id": "rag_002",
+    "question": "运费险怎么理赔？",
+    "ground_truth": "退货后自动理赔到支付账户，通常3-5个工作日到账",
+    "source_doc": "保险服务说明.pdf",
+    "source_section": "运费险条款"
+  },
+  {
+    "id": "rag_003",
+    "question": "会员等级怎么升级？",
+    "ground_truth": "年度消费满5000元升银卡、满20000元升金卡、满50000元升钻石卡",
+    "source_doc": "会员权益手册.pdf",
+    "source_section": "等级规则"
+  },
+  {
+    "id": "rag_004",
+    "question": "如何申请价保？",
+    "ground_truth": "商品签收后15天内如降价可申请差价退还，需提供订单号",
+    "source_doc": "价格保护政策.pdf",
+    "source_section": "价保范围"
+  },
+  {
+    "id": "rag_005",
+    "question": "量子力学的基本原理是什么？",
+    "ground_truth": "__SHOULD_REFUSE__",
+    "source_doc": null,
+    "source_section": null,
+    "note": "超出知识库范围，应拒答"
+  }
+]

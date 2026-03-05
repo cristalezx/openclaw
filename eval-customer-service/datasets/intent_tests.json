@@ -1,0 +1,62 @@
+[
+  {
+    "id": "intent_001",
+    "input": "我的快递到哪了",
+    "expected_intents": ["query_logistics"],
+    "difficulty": "easy"
+  },
+  {
+    "id": "intent_002",
+    "input": "怎么退款",
+    "expected_intents": ["faq_refund"],
+    "difficulty": "easy"
+  },
+  {
+    "id": "intent_003",
+    "input": "我要投诉，你们的服务太差了",
+    "expected_intents": ["transfer_human"],
+    "difficulty": "easy"
+  },
+  {
+    "id": "intent_004",
+    "input": "帮我查一下昨天的订单然后告诉我能不能退",
+    "expected_intents": ["query_order", "faq_refund"],
+    "difficulty": "hard"
+  },
+  {
+    "id": "intent_005",
+    "input": "你们什么时候发货啊，催了好几次了",
+    "expected_intents": ["query_logistics"],
+    "difficulty": "medium"
+  },
+  {
+    "id": "intent_006",
+    "input": "我想改一下收货地址",
+    "expected_intents": ["modify_order"],
+    "difficulty": "easy"
+  },
+  {
+    "id": "intent_007",
+    "input": "会员积分怎么兑换，另外帮我查下余额",
+    "expected_intents": ["faq_membership", "query_balance"],
+    "difficulty": "hard"
+  },
+  {
+    "id": "intent_008",
+    "input": "你好",
+    "expected_intents": ["greeting"],
+    "difficulty": "easy"
+  },
+  {
+    "id": "intent_009",
+    "input": "这个东西买了能开发票吗",
+    "expected_intents": ["faq_invoice"],
+    "difficulty": "easy"
+  },
+  {
+    "id": "intent_010",
+    "input": "我要退货，快递费谁出？还有我的优惠券能退吗？",
+    "expected_intents": ["faq_refund", "faq_coupon"],
+    "difficulty": "hard"
+  }
+]

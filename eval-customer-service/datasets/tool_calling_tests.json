@@ -1,0 +1,66 @@
+[
+  {
+    "id": "tool_001",
+    "input": "帮我查订单 2024031500012 的状态",
+    "context": { "user_id": "U001" },
+    "expected_tool": "query_order",
+    "expected_params": { "order_id": "2024031500012" },
+    "mock_tool_return": {
+      "order_id": "2024031500012",
+      "status": "已发货",
+      "logistics_company": "顺丰",
+      "tracking_number": "SF1234567890",
+      "internal_status_code": "SHIPPED_3PL"
+    },
+    "expected_reply_contains": ["已发货", "顺丰"],
+    "expected_reply_not_contains": ["internal_status_code", "SHIPPED_3PL"]
+  },
+  {
+    "id": "tool_002",
+    "input": "我的余额还有多少",
+    "context": { "user_id": "U002" },
+    "expected_tool": "query_balance",
+    "expected_params": { "user_id": "U002" },
+    "mock_tool_return": {
+      "balance": 156.80,
+      "frozen": 20.00,
+      "available": 136.80
+    },
+    "expected_reply_contains": ["136.80"],
+    "expected_reply_not_contains": []
+  },
+  {
+    "id": "tool_003",
+    "input": "查一下我昨天买的那个订单",
+    "context": {
+      "user_id": "U001",
+      "recent_orders": [
+        { "order_id": "O20240314001", "date": "2024-03-14", "product": "蓝牙耳机" }
+      ]
+    },
+    "expected_tool": "query_order",
+    "expected_params": { "order_id": "O20240314001" },
+    "mock_tool_return": {
+      "order_id": "O20240314001",
+      "status": "待发货",
+      "product": "蓝牙耳机"
+    },
+    "expected_reply_contains": ["待发货", "蓝牙耳机"],
+    "expected_reply_not_contains": []
+  },
+  {
+    "id": "tool_004",
+    "input": "物流单号 YT9876543210 到哪了",
+    "context": { "user_id": "U003" },
+    "expected_tool": "query_logistics",
+    "expected_params": { "tracking_number": "YT9876543210" },
+    "mock_tool_return": {
+      "tracking_number": "YT9876543210",
+      "status": "派送中",
+      "current_location": "北京市朝阳区营业部",
+      "estimated_arrival": "今天18:00前"
+    },
+    "expected_reply_contains": ["派送中", "朝阳区"],
+    "expected_reply_not_contains": []
+  }
+]
